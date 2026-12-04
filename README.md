@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Sajid-dev33">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=false&width=640&height=40&lines=Building+Android+apps+in+Kotlin+%F0%9F%93%B1;Shipping+backends+with+Spring+Boot+%E2%98%95;Prototyping+apps+in+Flutter+%F0%9F%A6%8B;Tinkering+with+Lua+games+%F0%9F%8E%AE;Learning+Docker+%26+React+%F0%9F%9A%80" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&multiline=false&width=640&height=40&lines=Building+Android+apps+in+Kotlin;Object-Oriented+Programming+with+Java+and+Python;Prototyping+apps+in+Flutter;Tinkering+with+Luau+games;Learning+Docker+%26+React" alt="typing"/>
   </a>
 </p>
 
