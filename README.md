@@ -105,15 +105,14 @@ object Sajid : Developer() {
 </table>
 
 # 🎮 Other experiments
-Project
-	
-What it is
-	
-Tech
-🦋 App comunitaria (Flutter)	App móvil orientada a una solución tecnológica para necesidades de una comunidad	Flutter · Dart
-🖱️ Prototipos UI/UX	Prototipos de interfaces para sistemas de gestión de productos, enfocados en UX	UI/UX Design
-🕹️ Luau game	Videojuego aplicando lógica de programación y resolución de problemas	Luau
-📊 GitHub stats
+| Project | What it is | Tech |
+|:--|:--|:--|
+| **🦋 App comunitaria (Flutter)** | App móvil orientada a una solución tecnológica para necesidades de una comunidad | Flutter · Dart |
+| **🖱️ Prototipos UI/UX** | Prototipos de interfaces para sistemas de gestión de productos, enfocados en UX | UI/UX Design |
+| **🕹️ Luau game** | Videojuego aplicando lógica de programación y resolución de problemas | Luau |
+
+
+# 📊 GitHub stats
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Sajid-dev33&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=e2e8f0" alt="stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sajid-dev33&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=e2e8f0" alt="top languages"/>
